@@ -23,11 +23,15 @@ async def anthropic_llm(
     messages = [
         {"role": "user", "content": prompt},
     ]
-    response = await anthropic_client.messages.create(
-        model=model,
-        system="You are a helpful assistant.",
-        messages=messages,  # type: ignore
-        temperature=0.5,
-        max_tokens=max_tokens,
-    )
-    return response.content
+    try:
+        response = await anthropic_client.messages.create(
+            model=model,
+            system="You are a helpful assistant.",
+            messages=messages,  # type: ignore
+            temperature=0.5,
+            max_tokens=max_tokens,
+        )
+        return response.content
+    except Exception as e:
+        print(f"Error during Anthropic API call: {e}")
+        raise e
