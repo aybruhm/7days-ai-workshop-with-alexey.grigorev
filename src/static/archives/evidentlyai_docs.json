@@ -1,0 +1,26 @@
+[
+    {
+        "content": "images for the changelog page",
+        "filename": "docs-main/images/changelog/readme.md"
+    },
+    {
+        "content": "illustrations used for the key conceptual guides (Library overview, Platform overview)",
+        "filename": "docs-main/images/concepts/readme.md"
+    },
+    {
+        "content": "images for dashboard panel design",
+        "filename": "docs-main/images/dashboard/readme.md"
+    },
+    {
+        "content": "screenshots for specific guides or cookbook examples",
+        "filename": "docs-main/images/examples/readme.md"
+    },
+    {
+        "content": "images for the evaluations/metrics in the docs",
+        "filename": "docs-main/images/metrics/readme.md"
+    },
+    {
+        "content": "images for datagen section",
+        "filename": "docs-main/images/synthetic/readme.md"
+    }
+]
