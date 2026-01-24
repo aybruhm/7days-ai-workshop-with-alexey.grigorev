@@ -38,7 +38,15 @@ uv run -m src.read_repo
 Execute the manual chunking tests:
 
 ```bash
-uv run -m src.tests.manual.test_chunking
+uv run -m src.tests.manual.02_test_chunking
+```
+
+### Run Retrieval Tests
+
+Execute the manual retrieval tests:
+
+```bash
+uv run -m src.tests.manual.03_test_retrieval
 ```
 
 ## Technical Choices
@@ -52,14 +60,20 @@ uv run -m src.tests.manual.test_chunking
 
 - `src/`: Source code
   - `chunking.py`: Text chunking utilities
+  - `retrieval.py`: Retrieval functionalities
   - `llm.py`: LLM-related functionality
   - `read_repo.py`: Main script to download repository data
   - `http/zip_archives.py`: Utilities for handling ZIP archives
+  - `static/archives`: Directory for saved ZIP files
+    - `DataTalksClub_faq.json`: Example JSON data file
+    - `evidentlyai_docs.json`: Example JSON data file
   - `utils/`: Utility modules
     - `archives.py`: Archive handling utilities
   - `tests/manual/`: Manual tests
-    - `test_chunking.py`: Chunking tests
-    - `test_frontmatter.py`: Frontmatter tests
+    - `example.md`: Example markdown file with frontmatter
+    - `01_test_frontmatter.py`: Frontmatter tests
+    - `02_test_chunking.py`: Chunking tests
+    - `03_test_retrieval.py`: Retrieval tests
   - `static/archives/`: Directory for saved JSON data
 - `Makefile`: Build automation
 - `pyproject.toml`: Project configuration
