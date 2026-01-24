@@ -1,4 +1,5 @@
 from src.http.zip_archives import fetch_and_extract_zip
+from src.utils.archives import save_json_file
 
 
 async def read_repo_data(repo_owner: str, repo_name: str):
@@ -14,8 +15,12 @@ async def read_repo_data(repo_owner: str, repo_name: str):
     """
 
     url = f"https://codeload.github.com/{repo_owner}/{repo_name}/zip/refs/heads/main"
-    data = await fetch_and_extract_zip(url=url)
-    return data
+    repo_data = await fetch_and_extract_zip(url=url)
+    await save_json_file(
+        filepath=f"src/static/archives/{repo_owner}_{repo_name}.json",
+        content=repo_data,
+    )
+    return repo_data
 
 
 if __name__ == "__main__":
