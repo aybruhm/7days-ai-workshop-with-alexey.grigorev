@@ -2,7 +2,6 @@
 
 ## Description
 
-This project downloads and processes markdown files from GitHub repositories.
 
 ## Author's Note
 
