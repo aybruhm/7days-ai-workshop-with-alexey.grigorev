@@ -1,6 +1,6 @@
 from minsearch import VectorSearch, Index
 from numpy.typing import NDArray
-from sentence_transformers import SentenceTransformer
+from sentence_transformers import SentenceTransformer # pyright: ignore[reportMissingImports]
 
 
 # Model has been trained explicitly for question-answering tasks.
