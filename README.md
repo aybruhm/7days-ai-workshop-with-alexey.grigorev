@@ -49,6 +49,14 @@ Execute the manual retrieval tests:
 uv run -m src.tests.manual.03_test_retrieval
 ```
 
+### Run LLM Tools Tests
+
+Execute the manual LLM tools tests:
+
+```bash
+uv run -m src.tests.manual.04_test_llm_tools
+```
+
 ## Technical Choices
 
 - **Async HTTP Requests**: Used `aiohttp` instead of `requests` for downloading ZIP files from GitHub to enable asynchronous operations and better performance.
@@ -61,6 +69,7 @@ uv run -m src.tests.manual.03_test_retrieval
 - `src/`: Source code
   - `chunking.py`: Text chunking utilities
   - `retrieval.py`: Retrieval functionalities
+  - `tools.py`: Tool definitions for LLMs
   - `llm.py`: LLM-related functionality
   - `read_repo.py`: Main script to download repository data
   - `http/zip_archives.py`: Utilities for handling ZIP archives
@@ -74,6 +83,7 @@ uv run -m src.tests.manual.03_test_retrieval
     - `01_test_frontmatter.py`: Frontmatter tests
     - `02_test_chunking.py`: Chunking tests
     - `03_test_retrieval.py`: Retrieval tests
+    - `04_test_llm_tools.py`: LLM tools tests
   - `static/archives/`: Directory for saved JSON data
 - `Makefile`: Build automation
 - `pyproject.toml`: Project configuration
