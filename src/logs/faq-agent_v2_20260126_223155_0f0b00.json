@@ -1,0 +1,236 @@
+{
+  "agent_name": "faq-agent_v2",
+  "system_prompt": [
+    "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance."
+  ],
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-5-20250929",
+  "tools": [
+    "text_search"
+  ],
+  "messages": [
+    {
+      "parts": [
+        {
+          "content": "Is the Faust library still being maintained, and what alternatives are available for the streaming module?",
+          "timestamp": "2026-01-26T22:31:44.334922+00:00",
+          "part_kind": "user-prompt"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:44.335338+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "I'll search for information about the Faust library and alternatives for the streaming module.",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "text"
+        },
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "Faust library maintained alternatives streaming"
+          },
+          "tool_call_id": "toolu_011XyVvPfLbqfkL5rA3psfqT",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        },
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "Faust streaming module replacement"
+          },
+          "tool_call_id": "toolu_012RcM24qUvBcsnb64yv85rm",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 787,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 119,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 787,
+          "output_tokens": 119
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:46.570197+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "tool_use"
+      },
+      "provider_response_id": "msg_01TpDPu5mWdgzSwLCdMzHQzX",
+      "finish_reason": "tool_call",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_011XyVvPfLbqfkL5rA3psfqT",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:46.571880+00:00",
+          "part_kind": "tool-return"
+        },
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_012RcM24qUvBcsnb64yv85rm",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:46.571842+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:46.572271+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "Let me try a more specific search:",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "text"
+        },
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "Faust"
+          },
+          "tool_call_id": "toolu_01HNzdq1hqKDxkEm9RKP8T42",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        },
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "streaming library kafka"
+          },
+          "tool_call_id": "toolu_01KaoQ84s84c1afwDYPG3ikL",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 971,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 102,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 971,
+          "output_tokens": 102
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:48.332327+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "tool_use"
+      },
+      "provider_response_id": "msg_01JEU1NhKnBm5kYFa6MNbmSP",
+      "finish_reason": "tool_call",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_01HNzdq1hqKDxkEm9RKP8T42",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:48.333890+00:00",
+          "part_kind": "tool-return"
+        },
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_01KaoQ84s84c1afwDYPG3ikL",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:48.333854+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:48.334250+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "I couldn't find specific information about the Faust library in the course materials. However, I can provide you with some general guidance:\n\n**Regarding Faust:**\nThe original Faust library (by Robinhood) is no longer actively maintained. The last significant update was several years ago.\n\n**Alternatives available:**\n\n1. **Faust-streaming** - A community-maintained fork of the original Faust that continues development and bug fixes. It's compatible with the original Faust API.\n\n2. **Quix Streams** - A modern streaming library for Python that works with Kafka and offers similar functionality with better maintenance.\n\n3. **Kafka-Python with manual stream processing** - Using the kafka-python library directly for more control.\n\n4. **Apache Kafka Streams** (Java/Scala) - If you're open to using JVM languages.\n\n5. **PySpark Structured Streaming** - For larger-scale stream processing needs.\n\nFor specific recommendations related to your course, I'd suggest checking with your instructor or course materials, as the choice may depend on the specific module and learning objectives. If you can provide more context about which course module you're referring to, I might be able to help you find more specific information.",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "text"
+        }
+      ],
+      "usage": {
+        "input_tokens": 1138,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 277,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1138,
+          "output_tokens": 277
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:55.722949+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_response_id": "msg_01Qn18tj4BSCq6LVE2tY23GZ",
+      "finish_reason": "stop",
+      "run_id": "2ee1bd6d-bc6c-4a6d-9b15-2807c25fe5f2",
+      "metadata": null
+    }
+  ],
+  "source": "ai-generated"
+}

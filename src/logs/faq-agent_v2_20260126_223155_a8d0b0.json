@@ -1,0 +1,243 @@
+{
+  "agent_name": "faq-agent_v2",
+  "system_prompt": [
+    "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance."
+  ],
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-5-20250929",
+  "tools": [
+    "text_search"
+  ],
+  "messages": [
+    {
+      "parts": [
+        {
+          "content": "What's the best way to clone the course repository and set up my own GitHub repo for the course?",
+          "timestamp": "2026-01-26T22:31:44.335063+00:00",
+          "part_kind": "user-prompt"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:44.335460+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "clone course repository setup GitHub repo"
+          },
+          "tool_call_id": "toolu_01Q2bbwgSU7WtjQPMuuK2XNc",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 788,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 58,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 788,
+          "output_tokens": 58
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:46.030408+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "tool_use"
+      },
+      "provider_response_id": "msg_01KopPHMiBeuxZc2jgSnEQR7",
+      "finish_reason": "tool_call",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_01Q2bbwgSU7WtjQPMuuK2XNc",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:46.031821+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:46.032270+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "fork repository GitHub"
+          },
+          "tool_call_id": "toolu_01WJ5YS6FnxG8qEyY6kDBJ26",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 860,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 55,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 860,
+          "output_tokens": 55
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:47.227541+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "tool_use"
+      },
+      "provider_response_id": "msg_01MTPRUPPoYj81gq1zPryPKR",
+      "finish_reason": "tool_call",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_01WJ5YS6FnxG8qEyY6kDBJ26",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:47.228766+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:47.229101+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "args": {
+            "query": "git clone create repository"
+          },
+          "tool_call_id": "toolu_01CdA75XvC6h3fTuJFPStJAL",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 928,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 56,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 928,
+          "output_tokens": 56
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:48.866955+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "tool_use"
+      },
+      "provider_response_id": "msg_01Wys7mWMQVDqWP5i3hB8Utv",
+      "finish_reason": "tool_call",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [],
+          "tool_call_id": "toolu_01CdA75XvC6h3fTuJFPStJAL",
+          "metadata": null,
+          "timestamp": "2026-01-26T22:31:48.868117+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2026-01-26T22:31:48.868486+00:00",
+      "instructions": "You are a helpful assistant for a course.  \n\nUse the search tool to find relevant information from the course materials before answering questions.  \n\nIf you can find specific information through search, use it to provide accurate answers.\n\nAlways include references by citing the filename of the source material you used.  \nWhen citing the reference, replace \"faq-main\" by the full path to the GitHub repository: \"https://github.com/DataTalksClub/faq/blob/main/\"\nFormat: [LINK TITLE](FULL_GITHUB_LINK)\n\nIf the search doesn't return relevant results, let the user know and provide general guidance.",
+      "kind": "request",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "I wasn't able to find specific instructions in the course materials about this, but I can provide you with general best practices for cloning the course repository and setting up your own GitHub repo:\n\n## Best Approach:\n\n**1. Fork the Repository (Recommended)**\n   - Go to the course repository on GitHub\n   - Click the \"Fork\" button in the top right\n   - This creates your own copy of the repo under your GitHub account\n   - Clone your fork: `git clone https://github.com/YOUR_USERNAME/REPO_NAME.git`\n\n**2. Alternative: Clone and Create New Repo**\n   - Clone the course repo: `git clone https://github.com/COURSE_ORG/REPO_NAME.git`\n   - Remove the original remote: `git remote remove origin`\n   - Create a new repository on GitHub (don't initialize it)\n   - Add your new repo as remote: `git remote add origin https://github.com/YOUR_USERNAME/YOUR_NEW_REPO.git`\n   - Push to your repo: `git push -u origin main`\n\n**3. Keep Track of Updates**\n   - Add the original repo as upstream: `git remote add upstream https://github.com/COURSE_ORG/REPO_NAME.git`\n   - Pull updates when needed: `git fetch upstream && git merge upstream/main`\n\n**Which course are you taking?** I can search for more specific instructions if you let me know which DataTalks.Club course you're referring to.",
+          "id": null,
+          "provider_name": null,
+          "provider_details": null,
+          "part_kind": "text"
+        }
+      ],
+      "usage": {
+        "input_tokens": 997,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 343,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 997,
+          "output_tokens": 343
+        }
+      },
+      "model_name": "claude-sonnet-4-5-20250929",
+      "timestamp": "2026-01-26T22:31:55.862958+00:00",
+      "kind": "response",
+      "provider_name": "anthropic",
+      "provider_url": "https://api.anthropic.com",
+      "provider_details": {
+        "finish_reason": "end_turn"
+      },
+      "provider_response_id": "msg_01Di1PKxrtCeAeAPvQCjguGu",
+      "finish_reason": "stop",
+      "run_id": "4acc5eab-19ca-4393-a502-6efef28f5bfe",
+      "metadata": null
+    }
+  ],
+  "source": "ai-generated"
+}
