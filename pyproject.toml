@@ -9,6 +9,7 @@ dependencies = [
     "aiohttp>=3.13.3",
     "anthropic>=0.76.0",
     "minsearch>=0.0.7",
+    "pandas>=3.0.0",
     "pydantic-ai>=1.47.0",
     "python-dotenv>=1.2.1",
     "python-frontmatter>=1.1.0",
