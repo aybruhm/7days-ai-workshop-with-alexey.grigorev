@@ -57,6 +57,14 @@ Execute the manual LLM tools tests:
 uv run -m src.tests.manual.04_test_llm_tools
 ```
 
+### Run Evaluation Tests
+
+Execute the evaluation tests:
+
+```bash
+uv run -m src.tests.manual.05_test_llm_evaluation
+```
+
 ## Technical Choices
 
 - **Async HTTP Requests**: Used `aiohttp` instead of `requests` for downloading ZIP files from GitHub to enable asynchronous operations and better performance.
@@ -67,12 +75,17 @@ uv run -m src.tests.manual.04_test_llm_tools
 ## Project Structure
 
 - `src/`: Source code
+  - `agents.py`: Agent definitions
   - `chunking.py`: Text chunking utilities
+  - `evaluation.py`: Evaluation definitions (llm as a judge)
+  - `llm.py`: LLM-related functionality
+  - `logging.py`: Logging utilities
+  - `read_repo.py`: Main script to download repository data
   - `retrieval.py`: Retrieval functionalities
   - `tools.py`: Tool definitions for LLMs
-  - `llm.py`: LLM-related functionality
-  - `read_repo.py`: Main script to download repository data
+  - `types.py`: Pydantic types definitions
   - `http/zip_archives.py`: Utilities for handling ZIP archives
+  - `logs/*.json`: Log files based on agent interactions
   - `static/archives`: Directory for saved ZIP files
     - `DataTalksClub_faq.json`: Example JSON data file
     - `evidentlyai_docs.json`: Example JSON data file
@@ -84,6 +97,7 @@ uv run -m src.tests.manual.04_test_llm_tools
     - `02_test_chunking.py`: Chunking tests
     - `03_test_retrieval.py`: Retrieval tests
     - `04_test_llm_tools.py`: LLM tools tests
+    - `05_test_llm_evaluation.py`: LLM evaluation tests
   - `static/archives/`: Directory for saved JSON data
 - `Makefile`: Build automation
 - `pyproject.toml`: Project configuration
