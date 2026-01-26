@@ -1,4 +1,3 @@
-import os
 import json
 import random
 from typing import Any
@@ -62,9 +61,9 @@ async def test_pydantic_ai_agent_logging(user_prompt: str):
 
 
 async def test_pydantic_ai_agent_with_llm_as_a_judge():
-    log_record = await load_log_file(
-        log_file=os.path.join(LOG_DIR, "faq-agent_v2_20260126_203552_a2fe6d.json")
-    )
+    logs_with_faq_agent_v2 = LOG_DIR.glob("faq-agent_v2_*.json")
+    log_file = random.choice(list(logs_with_faq_agent_v2))
+    log_record = await load_log_file(log_file=log_file)
 
     eval_agent = await llm_as_a_judge()
     checklist = await evaluate_log_record(eval_agent, log_record)  # type: ignore
@@ -175,6 +174,6 @@ if __name__ == "__main__":
     # default_input = "I just discovered the course, can I join now?"
     # asyncio.run(test_pydantic_ai_agent_logging(user_prompt=user_input or default_input))
 
-    # asyncio.run(test_pydantic_ai_agent_with_llm_as_a_judge())
+    asyncio.run(test_pydantic_ai_agent_with_llm_as_a_judge())
 
-    asyncio.run(test_pydantic_ai_agent_with_batch_eval())
+    # asyncio.run(test_pydantic_ai_agent_with_batch_eval())
