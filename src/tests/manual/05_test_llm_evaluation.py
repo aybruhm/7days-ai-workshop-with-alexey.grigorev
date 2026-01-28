@@ -9,7 +9,7 @@ from tqdm.auto import tqdm
 
 from src.types import EvaluationChecklist
 from src.utils.archives import read_json_file
-from src.logging import log_interaction_to_file, load_log_file
+from src.logger import log_interaction_to_file, load_log_file
 from src.evaluation import llm_as_a_judge, evaluate_log_record
 from src.retrieval import _load_embeddings_and_data, embedding_model
 from src.agents import faq_agent, faq_agent_v2, question_generator_agent

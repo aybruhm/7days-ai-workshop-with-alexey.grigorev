@@ -3,7 +3,7 @@ from typing import Any
 
 from pydantic_ai import Agent
 
-from src.logging import simplify_log_messages
+from src.logger import simplify_log_messages
 from src.types import EvaluationChecklist
 
 
