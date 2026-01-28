@@ -2,6 +2,21 @@
 
 ## Description
 
+This project demonstrates intelligent chunking, retrieval, and interaction with large language models (LLMs) using Anthropic's API. It includes tools for downloading repository data, chunking text, retrieving relevant information, and evaluating LLM responses.
+
+In a nutshell, the project allows you to:
+
+- Download and extract markdown files from specified GitHub repositories.
+- Chunk the text intelligently using an Anthropic LLM.
+- Retrieve relevant chunks based on user queries.
+- Interact with the data using a Streamlit chat interface.
+
+### Definitions
+
+- Chunking: The process of breaking down large text documents into smaller, manageable pieces (chunks) for easier processing and retrieval.
+- Retrieval: The process of finding and returning relevant chunks of text based on a user's query.
+- LLM Tools: Tools that leverage large language models to perform specific tasks, such as answering questions or generating text.
+- Evaluation: The process of assessing the quality of LLM responses using predefined criteria.
 
 ## Author's Note
 
@@ -92,6 +107,7 @@ uv run streamlit run src/ui.py
   - `retrieval.py`: Retrieval functionalities
   - `tools.py`: Tool definitions for LLMs
   - `types.py`: Pydantic types definitions
+  - `ui.py`: Streamlit user interface
   - `http/zip_archives.py`: Utilities for handling ZIP archives
   - `logs/*.json`: Log files based on agent interactions
   - `static/archives`: Directory for saved ZIP files
