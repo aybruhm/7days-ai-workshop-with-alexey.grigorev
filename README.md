@@ -65,6 +65,14 @@ Execute the evaluation tests:
 uv run -m src.tests.manual.05_test_llm_evaluation
 ```
 
+### Run the Chat UI
+
+Launch the Streamlit chat interface:
+
+```bash
+uv run streamlit run src/ui.py
+```
+
 ## Technical Choices
 
 - **Async HTTP Requests**: Used `aiohttp` instead of `requests` for downloading ZIP files from GitHub to enable asynchronous operations and better performance.
